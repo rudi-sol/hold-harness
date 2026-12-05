@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "sampleRate": 16000,
+  "steps": [
+    {"label": "transfer announcement", "kind": "recording", "durationMs": 2425, "pcm": "../fixtures/asterisk/pls-hold-while-try.pcm"},
+    {"label": "waiting for pickup", "kind": "silence", "durationMs": 2000},
+    {"label": "pickup greeting", "kind": "human", "durationMs": 787, "pcm": "../fixtures/asterisk/hello.pcm"},
+    {"label": "wait for reply", "kind": "after_human", "durationMs": 2000}
+  ]
+}

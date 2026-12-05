@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "sampleRate": 16000,
+  "steps": [
+    {"label": "four-note hold", "kind": "music", "durationMs": 4000, "pcm": "../fixtures/tones.pcm"},
+    {"label": "quiet line", "kind": "silence", "durationMs": 1000}
+  ]
+}

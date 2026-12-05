@@ -1,0 +1,7 @@
+{
+  "name": "hold-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "bun test", "demo": "bun src/cli.ts examples/transfer.json respond"}
+}
